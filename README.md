@@ -1,6 +1,6 @@
 # fortress-package
 
-A lightweight Python security monitoring package designed to detect, alert on, and tarpitch suspicious system activity in real time.
+A lightweight Python package providing process monitoring, alert logging, and TCP tarpitting components.
 
 ## Features
 
@@ -11,14 +11,13 @@ A lightweight Python security monitoring package designed to detect, alert on, a
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.8+ (standard library only)
 
 ## Installation
 
 ```bash
 git clone https://github.com/piyyy314/fortress-package.git
 cd fortress-package
-pip install -r requirements.txt
 ```
 
 ## Usage
@@ -31,7 +30,7 @@ python fortress_main.py
 
 | Module | Description |
 |--------|-------------|
-| `fortress_main.py` | Entry point — orchestrates all security modules |
+| `fortress_main.py` | Entry point — startup and heartbeat logging |
 | `process_sentinel.py` | Process monitoring and anomaly detection |
 | `tarpit.py` | Connection tarpitting to slow attackers |
 | `alerts.py` | Alert dispatch system |
