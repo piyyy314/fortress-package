@@ -9,12 +9,12 @@
 
 *A lightweight standard-library Python package for process monitoring, alert logging, and TCP tarpitting experiments.*
 
-**Validation status:** no CI workflow or automated test suite is currently configured. No build/test badge is shown until reproducible checks exist.
+**Validation status:** a local `unittest` suite is provided in `test_fortress.py` (8 tests). Run it from the repository root with `python -m unittest test_fortress`. No GitHub Actions CI workflow is currently configured, so no live CI badge is shown.
 
 </div>
 
 
-## Features
+## Run local tests\n\n```bash\npython -m unittest test_fortress\n```\n\n## Features
 
 - **Process Sentinel** — Monitors running processes for anomalous behaviour
 - **Tarpit** — Slows down and traps malicious actors
