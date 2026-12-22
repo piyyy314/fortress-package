@@ -1,5 +1,3 @@
-<div align="center">
-
 # ⛨ FORTRESS // PROCESS DEFENSE PACKAGE
 
 **PROCESS MONITORING · ALERT DISPATCH · TCP TARPIT**
@@ -11,7 +9,6 @@
 
 **Validation status:** the `test_fortress.py` unittest suite (8 tests) runs in GitHub Actions on Python 3.11 and 3.12. Run the same suite locally with `python -m unittest test_fortress`.
 
-</div>
 
 
 ## Run local tests\n\n```bash\npython -m unittest test_fortress\n```\n\n## Features
