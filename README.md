@@ -4,12 +4,12 @@
 
 **PROCESS MONITORING · ALERT DISPATCH · TCP TARPIT**
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![CI](https://github.com/piyyy314/fortress-package/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/fortress-package/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776ab.svg?style=for-the-badge&logo=python)](https://www.python.org/)
 
 *A lightweight standard-library Python package for process monitoring, alert logging, and TCP tarpitting experiments.*
 
-**Validation status:** a local `unittest` suite is provided in `test_fortress.py` (8 tests). Run it from the repository root with `python -m unittest test_fortress`. No GitHub Actions CI workflow is currently configured, so no live CI badge is shown.
+**Validation status:** the `test_fortress.py` unittest suite (8 tests) runs in GitHub Actions on Python 3.11 and 3.12. Run the same suite locally with `python -m unittest test_fortress`.
 
 </div>
 
