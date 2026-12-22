@@ -1,8 +1,20 @@
-# fortress-package
+<div align="center">
 
-A lightweight Python package providing process monitoring, alert logging, and TCP tarpitting components.
+# ⛨ FORTRESS // PROCESS DEFENSE PACKAGE
 
-## Features
+**PROCESS MONITORING · ALERT DISPATCH · TCP TARPIT**
+
+[![CI](https://github.com/piyyy314/fortress-package/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/fortress-package/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776ab.svg?style=for-the-badge&logo=python)](https://www.python.org/)
+
+*A lightweight standard-library Python package for process monitoring, alert logging, and TCP tarpitting experiments.*
+
+**Validation status:** the `test_fortress.py` unittest suite (8 tests) runs in GitHub Actions on Python 3.11 and 3.12. Run the same suite locally with `python -m unittest test_fortress`.
+
+</div>
+
+
+## Run local tests\n\n```bash\npython -m unittest test_fortress\n```\n\n## Features
 
 - **Process Sentinel** — Monitors running processes for anomalous behaviour
 - **Tarpit** — Slows down and traps malicious actors
